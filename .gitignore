@@ -1,0 +1,6 @@
+.env
+rag_basic_env/
+__pycache__/
+hybrid-search/qdrant_storage/
+hybrid-search/__pycache__/
+rerank/__pycache__/
